@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>act06.html - Customer Address Directory</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f0;
+      margin: 0;
+      padding: 32px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .directory-container {
+      width: 100%;
+      max-width: 560px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .client-card {
+      background-color: #efefe9;
+      border: 1px solid #d5d5cc;
+      border-radius: 6px;
+      padding: 16px 20px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+      line-height: 1.45;
+      color: #333;
+    }
+
+    .client-name {
+      font-weight: 700;
+      color: #1f2937;
+    }
+
+    .client-address {
+      display: block;
+      margin-top: 2px;
+      color: #4b5563;
+    }
+  </style>
+</head>
+<body>
+  <div class="directory-container" id="directory"></div>
+
+  <script>
+    var customers = {
+      "John Doe": "123 Main St., Metropolis, USA",
+      "Jane Cheung": "123 Fake St., Vancouver B.C, Canada",
+      "Marie-France Lessard": "145 Longueil QC, Canada"
+    };
+
+    var directoryEl = document.getElementById("directory");
+
+    for (var client in customers) {
+      if (Object.prototype.hasOwnProperty.call(customers, client)) {
+        var card = document.createElement("div");
+        card.className = "client-card";
+        card.innerHTML =
+          'The address of client <span class="client-name">' +
+          client +
+          '</span> is:<span class="client-address">' +
+          customers[client] +
+          "</span>";
+        directoryEl.appendChild(card);
+      }
+    }
+  </script>
+</body>
+</html>
