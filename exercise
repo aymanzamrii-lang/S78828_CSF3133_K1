@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Information Card</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 16px;
+        }
+
+        .book-card {
+            max-width: 400px;
+            width: 100%;
+            box-sizing: border-box;
+            border: 2px solid #555;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 50px auto;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: darkblue;
+            margin-top: 0;
+        }
+
+        p {
+            font-size: 16px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="card-container"></div>
+
+    <script>
+        const book = {
+            ISBN: "978-0-596-80613-2",
+            Title: "JavaScript Cookbook",
+            Author: "Shelley Powers",
+            Publisher: "O'Reilly"
+        };
+
+        const container = document.getElementById("card-container");
+        container.innerHTML = `
+            <div class="book-card">
+                <h2>${book.Title}</h2>
+                <p><b>Author:</b> ${book.Author}</p>
+                <p><b>Publisher:</b> ${book.Publisher}</p>
+                <p><b>ISBN:</b> ${book.ISBN}</p>
+            </div>
+        `;
+    </script>
+
+</body>
+</html>
