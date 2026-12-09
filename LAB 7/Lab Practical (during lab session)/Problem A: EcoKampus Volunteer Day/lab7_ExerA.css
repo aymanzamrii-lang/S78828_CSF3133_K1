@@ -1,0 +1,178 @@
+
+/* General page styling */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+/* Fixed vertical side navigation */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 180px;
+    height: 100%;
+    background-color: #1b4332;
+    padding-top: 20px;
+    z-index: 1000;
+}
+
+.sidebar h3 {
+    color: white;
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Navigation hover effect */
+.sidebar a:hover {
+    background-color: #52b788;
+    color: black;
+}
+
+/* Main content area */
+main {
+    margin-left: 200px;
+    padding: 20px;
+}
+
+/* Banner styling */
+.banner {
+    position: relative;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px;
+    object-fit: fixed;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    text-align: center;
+}
+
+/* Slideshow styling */
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 250px;
+    object-fit: fixed;
+}
+
+/* Page section spacing */
+section {
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+/* Progress bar container */
+.progress-container {
+    background: #e0e0e0;
+    height: 25px;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Progress bar appearance */
+.progress-bar {
+    background: #4caf50;
+    height: 100%;
+    width: 0%;
+    transition: width 0.4s;
+}
+
+/* Percentage text */
+#percentage {
+    font-weight: bold;
+}
+
+/* Button styling */
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    background-color: #2d6a4f;
+    color: white;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #40916c;
+}
+
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+/* FAQ collapsible styling */
+.collapsible {
+    width: 100%;
+    text-align: left;
+    background-color: #2d6a4f;
+    color: white;
+    margin: 5px 0;
+}
+
+.content {
+    display: none;
+    padding: 10px;
+    background: #e8f5e9;
+}
+
+/* Registration full message */
+#message {
+    font-weight: bold;
+    color: red;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1b4332;
+    color: white;
+}
+
+/* Responsive layout for smaller screens */
+@media screen and (max-width: 600px) {
+    .sidebar {
+        width: 120px;
+    }
+
+    main {
+        margin-left: 130px;
+        padding: 10px;
+    }
+
+    .banner img {
+        height: 200px;
+    }
+
+    .banner-text {
+        font-size: 18px;
+    }
+}
