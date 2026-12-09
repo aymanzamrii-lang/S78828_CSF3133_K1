@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a class="logo" href="#home">MyPortfolio<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav id="navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#progress">Progress</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>Your Name</span></h1>
+        <h2>Computer Science Student</h2>
+
+        <p>
+            I am interested in web development, programming
+            and technology. This portfolio showcases my
+            background, skills and academic projects.
+        </p>
+
+        <a class="button" href="#projects">View My Work</a>
+        <a class="button outline" href="#contact">Contact Me</a>
+    </div>
+
+    <div class="portrait">
+        <img src="face.jpeg" alt="My Profile Photo">
+    </div>
+</section>
+
+<section class="section" id="about">
+    <p class="eyebrow">GET TO KNOW ME</p>
+    <h2>About Me</h2>
+
+    <div class="about-box">
+        <span>01</span>
+        <div>
+            <h3>Aspiring Developer & Lifelong Learner</h3>
+            <p>
+                I am a student who enjoys learning about
+                computer science and creating useful digital
+                solutions.
+            </p>
+            <p>
+                I am developing my knowledge in programming,
+                database systems and web interface design.
+                My goal is to improve my technical skills
+                and gain practical experience.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section pale" id="skills">
+    <p class="eyebrow">WHAT I AM LEARNING</p>
+    <h2>My Skills</h2>
+
+    <div class="cards">
+        <article>
+            <b>01</b>
+            <h3>HTML</h3>
+            <p>Building web page structures.</p>
+        </article>
+
+        <article>
+            <b>02</b>
+            <h3>CSS</h3>
+            <p>Designing responsive interfaces.</p>
+        </article>
+
+        <article>
+            <b>03</b>
+            <h3>JavaScript</h3>
+            <p>Adding interaction to websites.</p>
+        </article>
+
+        <article>
+            <b>04</b>
+            <h3>Java</h3>
+            <p>Learning object-oriented programming.</p>
+        </article>
+
+        <article>
+            <b>05</b>
+            <h3>SQL</h3>
+            <p>Creating and managing databases.</p>
+        </article>
+
+        <article>
+            <b>06</b>
+            <h3>Problem Solving</h3>
+            <p>Analysing problems and finding solutions.</p>
+        </article>
+    </div>
+</section>
+
+<section class="progress-section" id="progress">
+    <p class="eyebrow">MY DEVELOPMENT</p>
+    <h2>My Progress</h2>
+
+    <p class="progress-intro">
+        My current learning progress in different technical skills.
+    </p>
+
+    <div class="progress-container">
+
+        <div class="progress-item">
+            <div class="progress-label">
+                <span>HTML</span><span>90%</span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" data-progress="90"></div>
+            </div>
+        </div>
+
+        <div class="progress-item">
+            <div class="progress-label">
+                <span>CSS</span><span>80%</span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" data-progress="80"></div>
+            </div>
+        </div>
+
+        <div class="progress-item">
+            <div class="progress-label">
+                <span>JavaScript</span><span>65%</span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" data-progress="65"></div>
+            </div>
+        </div>
+
+        <div class="progress-item">
+            <div class="progress-label">
+                <span>Java</span><span>75%</span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" data-progress="75"></div>
+            </div>
+        </div>
+
+        <div class="progress-item">
+            <div class="progress-label">
+                <span>SQL</span><span>70%</span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" data-progress="70"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="projects">
+    <p class="eyebrow">SELECTED WORK</p>
+    <h2>My Projects</h2>
+
+    <div class="projects">
+        <article>
+            <small>PROJECT 01</small>
+            <h3>UMT E-ResiCare</h3>
+            <p>
+                A student residence complaint management
+                system concept for submitting complaints
+                and tracking their status.
+            </p>
+            <label>System Analysis</label>
+            <label>Web Design</label>
+        </article>
+
+        <article>
+            <small>PROJECT 02</small>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A responsive website introducing my
+                background, skills and academic projects.
+            </p>
+            <label>HTML</label>
+            <label>CSS</label>
+            <label>JavaScript</label>
+        </article>
+
+        <article>
+            <small>PROJECT 03</small>
+            <h3>Database Coursework</h3>
+            <p>
+                Practice creating database tables,
+                inserting records and writing SQL queries.
+            </p>
+            <label>SQL</label>
+            <label>Database</label>
+        </article>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div>
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Let's work on something meaningful.</h2>
+        <p>
+            Have a question or want to connect?
+            Send a message using the form.
+        </p>
+    </div>
+
+    <form id="contactForm">
+        <label for="visitorName">Your Name</label>
+        <input type="text" id="visitorName"
+               placeholder="Enter your name" required>
+
+        <label for="visitorEmail">Email Address</label>
+        <input type="email" id="visitorEmail"
+               placeholder="Enter your email" required>
+
+        <label for="visitorMessage">Message</label>
+        <textarea id="visitorMessage" rows="4"
+                  placeholder="Write your message" required></textarea>
+
+        <button class="button" type="submit">Send Message</button>
+        <p id="formResponse"></p>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 syzen. My Personal Portfolio.</p>
+    <a href="#home">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
