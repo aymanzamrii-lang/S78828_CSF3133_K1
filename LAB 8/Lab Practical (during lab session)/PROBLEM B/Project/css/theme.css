@@ -1,0 +1,657 @@
+
+/* =========================================
+   ERROR IDENTIFICATION AND CORRECTION
+========================================= */
+
+/*
+Error 15 (theme.css, Line 1):
+root changed to :root.
+Missing colon in CSS root selector.
+
+Error 16 (theme.css, Line 2):
+Added missing semicolon after --bs-primary.
+
+Error 17 (theme.css, Line 2-3):
+Added --bs-primary-rgb to customize Bootstrap primary colours.
+
+Error 18 (theme.css, Line 7):
+centre changed to center.
+
+Error 19 (theme.css, Line 10):
+Added missing semicolon after margin-bottom.
+
+Error 20 (theme.css, Line 13):
+.card:hovered changed to .card:hover.
+*/
+
+
+/* =========================================
+   1. GOOGLE FONTS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+
+/* =========================================
+   2. THEME VARIABLES
+========================================= */
+
+/* Error 15, 16 and 17 corrected here */
+
+:root {
+
+    --bs-primary: #6725CF;
+
+    --bs-primary-rgb: 103, 37, 207;
+
+    --bs-body-font-family: Arial, sans-serif;
+
+    --brand: #6725CF;
+
+    --brand-dark: #321078;
+
+    --brand-yellow: #FFC928;
+
+    --brand-light: #F5F1FF;
+
+}
+
+
+/* =========================================
+   3. GENERAL STYLING
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    color: #25213B;
+
+    background-color: #FFFFFF;
+
+    margin: 0;
+
+    line-height: 1.6;
+
+    overflow-x: hidden;
+
+}
+
+h1, h2, h3, h4, h5 {
+
+    font-family: 'Poppins', sans-serif;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================
+   4. NAVIGATION BAR
+========================================= */
+
+.navbar {
+
+    background: linear-gradient(90deg, #6826CE, #7625D8);
+
+    padding: 8px 0;
+
+}
+
+.navbar-brand {
+
+    font-size: 1.4rem;
+
+    text-align: center;
+
+    font-weight: 700;
+
+    color: white !important;
+
+}
+
+.navbar .nav-link {
+
+    color: white !important;
+
+    padding: 10px 12px;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+
+}
+
+.navbar .nav-link:hover {
+
+    color: var(--brand-yellow) !important;
+
+}
+
+.navbar .nav-link.active {
+
+    color: var(--brand-yellow) !important;
+
+    border-bottom: 2px solid var(--brand-yellow);
+
+}
+
+.navbar-toggler {
+
+    border-color: white;
+
+}
+
+.navbar-toggler:focus {
+
+    box-shadow: none;
+
+}
+
+.cart-btn {
+
+    background-color: var(--brand-yellow);
+
+    color: #321078;
+
+    font-weight: 600;
+
+    font-size: 12px;
+
+    border: none;
+
+}
+
+.cart-btn:hover {
+
+    background-color: #FFE078;
+
+    color: #321078;
+
+}
+
+
+/* =========================================
+   5. HERO HEADER
+========================================= */
+
+.hero-section {
+
+    background-image:
+        linear-gradient(
+            110deg,
+            #26105E,
+            #5421B8,
+            #7427DB
+        );
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    color: white;
+
+    padding: 65px 0;
+
+    min-height: 270px;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+.hero-section h1 {
+
+    color: white;
+
+    font-size: 34px;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+
+}
+
+.hero-section p {
+
+    color: white;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    margin-bottom: 15px;
+
+}
+
+.hero-image {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+
+/* =========================================
+   6. SHOP NOW BUTTON
+========================================= */
+
+.shop-btn {
+
+    background-color: var(--brand-yellow);
+
+    color: #321078;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    padding: 9px 18px;
+
+    border-radius: 5px;
+
+    border: none;
+
+}
+
+.shop-btn:hover {
+
+    background-color: #FFE078;
+
+    color: #321078;
+
+}
+
+
+/* =========================================
+   7. PRODUCT SECTION
+========================================= */
+
+.product-section {
+
+    padding-top: 35px;
+
+    padding-bottom: 45px;
+
+}
+
+.product-section h2 {
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    display: inline-block;
+
+    border-bottom: 2px solid var(--brand-yellow);
+
+    padding-bottom: 6px;
+
+}
+
+.section-description {
+
+    font-size: 11px;
+
+    color: #777777;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* =========================================
+   8. PRODUCT CARDS
+========================================= */
+
+.card {
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    border: 1px solid #E8E8E8;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+
+}
+
+
+/* Error 20 corrected:
+   .card:hover instead of .card:hovered */
+
+.card:hover {
+
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+
+    transform: translateY(-5px);
+
+}
+
+
+/* =========================================
+   9. PRODUCT IMAGE AREAS
+========================================= */
+
+.product-image {
+
+    width: 100%;
+
+    height: 130px;
+
+}
+
+.mouse-bg {
+
+    background: linear-gradient(120deg, #B88AF0, #7934D9);
+
+}
+
+.hub-bg {
+
+    background: linear-gradient(120deg, #F4C13A, #8746C8);
+
+}
+
+.stand-bg {
+
+    background: linear-gradient(120deg, #9CA8EF, #272D70);
+
+}
+
+
+/* =========================================
+   10. PRODUCT DETAILS
+========================================= */
+
+.card-body {
+
+    padding: 12px;
+
+}
+
+.card-title {
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #25213B;
+
+}
+
+.card-text {
+
+    font-size: 11px;
+
+    color: #777777;
+
+    line-height: 1.6;
+
+}
+
+.price {
+
+    color: var(--brand);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================
+   11. ADD TO CART BUTTON
+========================================= */
+
+.btn-primary {
+
+    background-color: var(--brand) !important;
+
+    border-color: var(--brand) !important;
+
+    color: white !important;
+
+}
+
+.btn-primary:hover {
+
+    background-color: #4B169E !important;
+
+    border-color: #4B169E !important;
+
+}
+
+.add-to-cart {
+
+    width: 100%;
+
+    background-color: var(--brand-yellow) !important;
+
+    border: none !important;
+
+    color: #321078 !important;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+}
+
+.add-to-cart:hover {
+
+    background-color: #F1B900 !important;
+
+    color: #321078 !important;
+
+}
+
+
+/* =========================================
+   12. CONTACT SECTION
+========================================= */
+
+.contact-section {
+
+    background-color: var(--brand-light);
+
+    padding: 35px 0;
+
+}
+
+.contact-section h2 {
+
+    text-align: center;
+
+    font-size: 19px;
+
+    margin-bottom: 20px;
+
+}
+
+.form-control {
+
+    padding: 10px;
+
+    border-radius: 5px;
+
+}
+
+.form-control:focus {
+
+    border-color: var(--brand);
+
+    box-shadow: 0 0 0 0.2rem rgba(103,37,207,0.2);
+
+}
+
+.form-label {
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================
+   13. SHOPPING CART MODAL
+========================================= */
+
+.modal-header {
+
+    background-color: var(--brand);
+
+    color: white;
+
+}
+
+.modal-header .btn-close {
+
+    filter: brightness(0) invert(1);
+
+}
+
+#cartItems .list-group-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================
+   14. TOAST NOTIFICATION
+========================================= */
+
+.toast-header {
+
+    background-color: var(--brand);
+
+    color: white;
+
+}
+
+.toast-header .btn-close {
+
+    filter: brightness(0) invert(1);
+
+}
+
+
+/* =========================================
+   15. FOOTER
+========================================= */
+
+footer {
+
+    background-color: #28105D;
+
+    color: #fff;
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+footer p {
+
+    margin: 0;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================
+   16. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+
+        padding: 45px 0;
+
+    }
+
+    .hero-section h1 {
+
+        font-size: 28px;
+
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .hero-section {
+
+        text-align: center;
+
+        padding: 40px 0;
+
+    }
+
+    .hero-section p {
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+    }
+
+    .hero-image {
+
+        margin-top: 25px;
+
+    }
+
+    .product-section {
+
+        padding: 30px 15px;
+
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .hero-section h1 {
+
+        font-size: 24px;
+
+    }
+
+    .product-image {
+
+        height: 160px;
+
+    }
+
+}
